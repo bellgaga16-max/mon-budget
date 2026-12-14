@@ -1,4 +1,4 @@
-const V='mon-budget-v5';
+const V='mon-budget-v6';
 const FILES=['./','index.html','app.js','config.js','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png'];
 const CDN=['https://www.gstatic.com/','https://fonts.googleapis.com/','https://fonts.gstatic.com/','https://cdnjs.cloudflare.com/'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)))});
