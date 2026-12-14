@@ -1,7 +1,7 @@
 {
   "name": "Mon budget",
   "short_name": "Mon budget",
-  "description": "Gestion financière personnelle : budget, épargne et suivi des dépenses en FCFA.",
+  "description": "Suivi simple des revenus et des dépenses en FCFA.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
